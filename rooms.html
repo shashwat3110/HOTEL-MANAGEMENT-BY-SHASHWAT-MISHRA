@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rooms | Hotel Grand View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Hotel Grand View</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h2>Our Accommodations</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Grand Deluxe</h3>
+                <p>Starting from $199/night</p>
+            </div>
+            <div class="card">
+                <h3>Ocean View Suite</h3>
+                <p>Starting from $299/night</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+      window.watsonAssistantChatOptions = {
+        integrationID: "38a16043-2b29-44f6-b734-182b98e53a6d",
+        region: "au-syd",
+        serviceInstanceID: "03c5c014-9b19-4f58-8050-a280165c0298",
+        onLoad: async (instance) => { await instance.render(); }
+      };
+      setTimeout(function(){
+        const t=document.createElement('script');
+        t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+        document.head.appendChild(t);
+      });
+    </script>
+</body>
+</html>
